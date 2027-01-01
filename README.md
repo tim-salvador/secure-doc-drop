@@ -1,5 +1,7 @@
 # secure-doc-drop
 
+Originally published at https://www.timsalvador.com/blog/secure-doc-drop/
+
 A reproducible setup for sending one sensitive file to one specific person without emailing it as an attachment and without handing anyone a password to manage. It puts the file in a private **Cloudflare R2** bucket behind a custom hostname gated by **Cloudflare Access**, authenticated with a **one-time PIN** Cloudflare emails straight to the recipient. Built entirely with Cloudflare's official [`cf`](https://developers.cloudflare.com/cf/) CLI, using an API token scoped to the minimum permissions the task actually needs.
 
 > Built and validated on macOS with a Cloudflare account already running a domain's DNS. Generalizes to any domain on Cloudflare; the specific permission boundaries documented here are current as of `cf` 1.4.0 and may shift as Cloudflare's API evolves.
